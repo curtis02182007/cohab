@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cohab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="phone">
+  <header>
+    <button class="brand" data-go="cohorts" aria-label="Bunkmate home"><span class="brand-mark"><i></i><i></i></span><span>Cohab</span></button>
+    <button class="avatar" id="hdr-avatar" data-go="profile" aria-label="Your profile">C</button>
+  </header>
+
+  <div id="v-cohorts" class="content">
+    <section class="cohort-hero">
+      <div class="hero-copy">
+        <p class="kicker" id="ic-spark"></p>
+        <h1>Your campus is full of <em>little worlds.</em></h1>
+        <p>Join the ones that feel like you. Every shared cohort makes your roommate matches a little more meaningful.</p>
+        <label class="search-box"><span id="ic-search"></span><input id="q" type="text" placeholder="Search cohorts" aria-label="Search cohorts"></label>
+        <button class="explore-button" id="explore">Explore worlds</button>
+      </div>
+      <div class="hero-world" aria-hidden="true">
+        <div class="orbit orbit-one" style="color:#9a6680"><span id="orb-art"></span></div>
+        <div class="orbit orbit-two" style="color:#4f8f96"><span id="orb-surf"></span></div>
+        <div class="hero-island" id="hero-island"></div>
+        <span class="sparkle s1">✦</span><span class="sparkle s2">✦</span><span class="sparkle s3">·</span>
+      </div>
+    </section>
+    <section class="your-worlds" id="your-worlds" hidden></section>
+    <section class="section-head" id="discover-head">
+      <p class="section-label">Discover cohorts</p>
+      <h2>Where do you want to land?</h2>
+      <p id="count"></p>
+    </section>
+    <section class="cohort-grid" id="grid"></section>
+    <p class="empty" id="empty" hidden>No cohorts match your search.</p>
+  </div>
+
+  <div id="v-discover" class="content disc" hidden>
+    <div class="disc-head">
+      <p class="disc-kicker" id="ic-compass"></p>
+      <h1 class="disc-title">Discover</h1>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="disc-deck" id="deck"></div>
+    <div class="disc-actions" id="disc-actions">
+      <button class="disc-round pass" id="disc-pass" aria-label="Pass"></button>
+      <button class="disc-round like" id="disc-like" aria-label="Like"></button>
+    </div>
+  </div>
+
+  <div id="v-messages" class="content msg" hidden>
+    <div class="disc-head">
+      <p class="disc-kicker" id="ic-message"></p>
+      <h1 class="disc-title">Messages</h1>
+    </div>
+    <section id="new-matches"></section>
+    <p class="section-label">Conversations</p>
+    <ul class="convo-list" id="convos"></ul>
+    <p class="msg-empty" id="msg-empty" hidden>Like someone on Discover to start a conversation.</p>
+  </div>
+
+  <div id="v-chat" class="content chatv" hidden>
+    <div class="chat-head">
+      <button class="icon-btn" id="chat-back" data-go="messages" aria-label="Back to messages"></button>
+      <button class="chat-who" id="chat-who" type="button" aria-label="Open profile">
+        <span class="av" id="chat-av"></span>
+        <span><strong id="chat-name"></strong><small id="chat-sub"></small></span>
+      </button>
+    </div>
+    <div class="chat-scroll" id="chat-scroll"></div>
+    <form class="composer" id="chat-form" autocomplete="off">
+      <input class="input" id="chat-input" type="text" placeholder="Message" aria-label="Message">
+      <button class="send" id="chat-send" type="submit" aria-label="Send"></button>
+    </form>
+  </div>
+
+  <div id="v-profile" class="content prof" hidden>
+    <div class="disc-head">
+      <p class="disc-kicker" id="ic-user"></p>
+      <h1 class="disc-title">Profile</h1>
+    </div>
+    <div id="prof"></div>
+  </div>
+
+  <nav class="bottom" aria-label="Main navigation">
+    <span class="nav-ind" id="nav-ind" aria-hidden="true"></span>
+    <button data-go="discover" id="n-discover"><span id="ni-compass"></span>Discover</button>
+    <button data-go="cohorts" id="n-cohorts"><span id="ni-users"></span>Cohorts</button>
+    <button data-go="messages" id="n-messages"><span id="ni-message"></span>Messages</button>
+    <button data-go="profile" id="n-profile"><span id="ni-user"></span>Profile</button>
+  </nav>
+  <div class="toast" id="toast"></div>
+</div>
+
+<script src="motion.js"></script>
+<script src="scenes.js"></script>
+<script src="scenes2.js"></script>
+<script src="art1.js"></script>
+<script src="art2.js"></script>
+<script src="art3.js"></script>
+<script src="islands.js"></script>
+<script src="app.js"></script>
+<script src="worlds.js"></script>
+<script src="home.js"></script>
+<script src="solar.js"></script>
+</body>
+</html>
